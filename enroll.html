@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>报名预约 — 外汉语 · 对外汉语教学</title>
+<meta name="description" content="在线预约试听课程，填写报名表单，选择你方便的上课日期。">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/enroll.css">
+</head>
+<body>
+
+<div class="brushline-top"></div>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">
+      <svg class="brand-mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="24" cy="24" r="22" stroke="#1a1a1a" stroke-width="2"/>
+        <path d="M24 8 L24 40 M12 16 Q24 22 36 16 M12 32 Q24 26 36 32" stroke="#b7372e" stroke-width="2" fill="none"/>
+        <circle cx="24" cy="24" r="4" fill="#f0b429"/>
+      </svg>
+      <span>外汉语<span class="brand-sub">Wàihànyǔ Studio</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">首页</a></li>
+      <li><a href="courses.html">课程内容</a></li>
+      <li><a href="enroll.html" class="active">报名预约</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="enroll-hero">
+  <div class="container reveal">
+    <p class="eyebrow">预约试听</p>
+    <h1 class="enroll-hero-title">报名预约</h1>
+    <p class="enroll-hero-desc">选择一个你方便的日期，填写下方表单，我会在 24 小时内通过邮箱与你确认具体上课时间。</p>
+  </div>
+</section>
+
+<section class="section section-tight">
+  <div class="container enroll-grid">
+
+    <!-- ============ 日历 ============ -->
+    <div class="calendar-card reveal">
+      <div class="calendar-header">
+        <h2 class="calendar-title">选择意向日期</h2>
+        <div class="calendar-nav">
+          <button type="button" class="cal-btn" id="prevMonth" aria-label="上一月">‹</button>
+          <span id="monthLabel" class="month-label">2026年6月</span>
+          <button type="button" class="cal-btn" id="nextMonth" aria-label="下一月">›</button>
+        </div>
+      </div>
+      <div class="calendar-weekdays">
+        <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+      </div>
+      <div class="calendar-grid" id="calendarGrid" role="grid" aria-label="日期选择"></div>
+      <p class="calendar-hint">
+        <span class="legend-dot legend-available"></span>可预约
+        <span class="legend-dot legend-selected"></span>已选择
+        <span class="legend-dot legend-past"></span>不可选
+      </p>
+      <p class="selected-readout" id="selectedReadout">尚未选择日期 — 请在日历中点击一个日期</p>
+    </div>
+
+    <!-- ============ 表单 ============ -->
+    <div class="form-card reveal">
+      <h2 class="form-title">在线报名表单</h2>
+      <form id="enrollForm" novalidate>
+
+        <div class="field">
+          <label for="fullName">姓名 <span class="req">*</span></label>
+          <input type="text" id="fullName" name="fullName" placeholder="请输入你的姓名" required>
+          <span class="field-error" data-error-for="fullName"></span>
+        </div>
+
+        <div class="field">
+          <label for="email">邮箱 <span class="req">*</span></label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          <span class="field-error" data-error-for="email"></span>
+        </div>
+
+        <div class="field">
+          <label for="phone">电话 / 微信</label>
+          <input type="tel" id="phone" name="phone" placeholder="方便联系的电话或微信号">
+        </div>
+
+        <div class="field">
+          <label for="level">中文水平</label>
+          <select id="level" name="level">
+            <option value="">请选择 — 零基础 / HSK 等级</option>
+            <option value="零基础">零基础</option>
+            <option value="HSK1-2">HSK 1–2 级</option>
+            <option value="HSK3-4">HSK 3–4 级</option>
+            <option value="HSK5-6">HSK 5–6 级</option>
+            <option value="母语者水平">接近母语者水平</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="course">目标课程 <span class="req">*</span></label>
+          <select id="course" name="course" required>
+            <option value="">请选择感兴趣的课程</option>
+            <option value="拼音">拼音</option>
+            <option value="新HSK教程">新 HSK 教程</option>
+            <option value="YCT">YCT</option>
+            <option value="新时代经贸汉语口语">新时代经贸汉语口语</option>
+            <option value="中文900句">中文 900 句</option>
+            <option value="一起说中文">一起说中文</option>
+            <option value="中国文化小课堂">中国文化小课堂</option>
+            <option value="中国歌曲">中国歌曲</option>
+            <option value="还不确定">还不确定，希望先咨询</option>
+          </select>
+          <span class="field-error" data-error-for="course"></span>
+        </div>
+
+        <div class="field">
+          <label for="dateDisplay">意向日期</label>
+          <input type="text" id="dateDisplay" name="dateDisplay" placeholder="请在左侧日历中选择" readonly>
+        </div>
+
+        <div class="field">
+          <label for="message">补充说明</label>
+          <textarea id="message" name="message" rows="3" placeholder="例如：方便的时间段、学习目标等（选填）"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary submit-btn">提交报名</button>
+        <p class="form-note" id="formNote">
+          ⚠️ 当前表单尚未连接邮箱服务，提交后会打开你的邮件客户端发送信息。后续接入 Formspree 等服务后将改为自动发送。
+        </p>
+      </form>
+
+      <div class="success-state" id="successState" hidden>
+        <svg viewBox="0 0 60 60" width="48" height="48" aria-hidden="true">
+          <circle cx="30" cy="30" r="28" fill="#b7372e"/>
+          <path d="M18 31 L26 39 L42 21" stroke="#fffbf0" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <h3>报名信息已准备好！</h3>
+        <p>你的邮件客户端应已打开待发送的报名邮件。如果没有自动打开，请直接发送邮件至 <strong>teacher@example.com</strong>。</p>
+        <button type="button" class="btn btn-outline" id="resetForm">填写新的报名</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ 学员好评 ============ -->
+<section class="section testimonial-section">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">学员好评</p>
+      <h2 class="section-title">来自学员的真实反馈</h2>
+    </div>
+    <div class="testimonial-row">
+      <blockquote class="testimonial-mini reveal">
+        <p>"报名流程很简单，老师回复也很快。"</p>
+        <cite>— Maria S.</cite>
+      </blockquote>
+      <blockquote class="testimonial-mini reveal">
+        <p>"试听课让我对课程安排有了清楚的认识。"</p>
+        <cite>— James L.</cite>
+      </blockquote>
+      <blockquote class="testimonial-mini reveal">
+        <p>"老师会根据我的水平调整教学节奏，很贴心。"</p>
+        <cite>— Yuki T.</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">外汉语 Wàihànyǔ</p>
+        <p class="footer-desc">专业对外汉语教学，一对一在线课堂。从拼音到流利表达，陪你走完每一步。</p>
+      </div>
+      <div class="footer-col">
+        <h4>导航</h4>
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="courses.html">课程内容</a></li>
+          <li><a href="enroll.html">报名预约</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>联系方式</h4>
+        <ul>
+          <li>邮箱：teacher@example.com</li>
+          <li>微信：your-wechat-id</li>
+          <li>工作时间：周一至周五 9:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 外汉语 Wàihànyǔ Studio. 个人教学网站。</span>
+      <span>设计示例内容，请替换为真实信息</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/enroll.js"></script>
+</body>
+</html>

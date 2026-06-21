@@ -1,0 +1,147 @@
+/* ============================================
+   课程页专属样式
+   ============================================ */
+
+.course-hero {
+  background: var(--ink);
+  padding: var(--space-lg) 0 var(--space-lg);
+}
+
+.course-hero-inner { max-width: 680px; }
+
+.course-hero .eyebrow { color: var(--gold); }
+.course-hero .eyebrow::before { background: var(--gold); }
+
+.course-hero-title {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(2rem, 4vw, 2.9rem);
+  line-height: 1.25;
+  color: var(--paper);
+  margin-bottom: 1.1rem;
+}
+
+.course-hero-desc {
+  color: rgba(255,251,240,0.72);
+  font-size: 1.02rem;
+  max-width: 560px;
+}
+
+/* ============ 课程网格 ============ */
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.course-card {
+  background: var(--paper-warm);
+  border: 1.5px solid var(--line-strong);
+  border-radius: 6px;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  scroll-margin-top: 90px;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 6px 9px 0 rgba(26,26,26,0.1);
+}
+
+.course-card-head {
+  height: 92px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.course-icon {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 1.7rem;
+  color: var(--paper);
+  letter-spacing: 0.02em;
+}
+
+.course-card-body {
+  padding: 1.4rem 1.5rem 1.6rem;
+}
+
+.course-level {
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--seal-red-deep);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.course-name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.22rem;
+  margin-bottom: 0.6rem;
+  color: var(--ink);
+}
+
+.course-desc {
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  line-height: 1.65;
+  margin-bottom: 1rem;
+}
+
+.course-meta {
+  border-top: 1px dashed var(--line-strong);
+  padding-top: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.course-meta li {
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 1080px) {
+  .course-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .course-grid { grid-template-columns: 1fr; }
+}
+
+/* ============ 学习流程 ============ */
+.process-section { background: var(--paper-warm); }
+
+.process-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.6rem;
+  counter-reset: step;
+}
+
+.process-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.process-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.08rem;
+  margin-bottom: 0.3rem;
+}
+
+.process-desc {
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 900px) {
+  .process-list { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .process-list { grid-template-columns: 1fr; }
+}

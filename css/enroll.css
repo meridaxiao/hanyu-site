@@ -1,0 +1,302 @@
+/* ============================================
+   报名预约页专属样式
+   ============================================ */
+
+.enroll-hero {
+  background: var(--paper-warm);
+  padding: var(--space-lg) 0 var(--space-md);
+  border-bottom: 1px solid var(--line);
+}
+
+.enroll-hero-title {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(2rem, 4vw, 2.7rem);
+  margin-bottom: 0.8rem;
+}
+
+.enroll-hero-desc {
+  max-width: 560px;
+  color: var(--ink-soft);
+  font-size: 1.02rem;
+}
+
+.enroll-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: var(--space-md);
+  align-items: start;
+}
+
+@media (max-width: 920px) {
+  .enroll-grid { grid-template-columns: 1fr; }
+}
+
+/* ============ 日历卡片 ============ */
+.calendar-card {
+  background: var(--paper);
+  border: 1.5px solid var(--line-strong);
+  border-radius: 8px;
+  padding: 1.8rem;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.2rem;
+}
+
+.calendar-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+.calendar-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.cal-btn {
+  width: 30px;
+  height: 30px;
+  border: 1.5px solid var(--line-strong);
+  border-radius: 4px;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, border-color 0.2s;
+}
+.cal-btn:hover { background: var(--gold); border-color: var(--gold); }
+
+.month-label {
+  font-weight: 700;
+  font-size: 0.95rem;
+  min-width: 90px;
+  text-align: center;
+}
+
+.calendar-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+.cal-cell {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.88rem;
+  border-radius: 5px;
+}
+
+.cal-filler { visibility: hidden; }
+
+.cal-day {
+  border: 1px solid transparent;
+  font-weight: 500;
+  color: var(--ink);
+  transition: background 0.18s, border-color 0.18s, color 0.18s;
+}
+
+.cal-available {
+  background: var(--paper-warm);
+  border-color: var(--line-strong);
+}
+.cal-available:hover {
+  background: var(--gold);
+  border-color: var(--gold-deep);
+}
+
+.cal-disabled {
+  color: rgba(26,26,26,0.28);
+  cursor: not-allowed;
+}
+
+.cal-selected {
+  background: var(--seal-red) !important;
+  color: var(--paper) !important;
+  border-color: var(--seal-red-deep) !important;
+  font-weight: 700;
+}
+
+.calendar-hint {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  margin-top: 1.1rem;
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  display: inline-block;
+  margin-right: 0.15rem;
+}
+.legend-dot:not(:first-child) { margin-left: 0.8rem; }
+.legend-available { background: var(--paper-warm); border: 1px solid var(--line-strong); }
+.legend-selected { background: var(--seal-red); }
+.legend-past { background: rgba(26,26,26,0.1); }
+
+.selected-readout {
+  margin-top: 1rem;
+  padding: 0.7rem 0.9rem;
+  background: var(--paper-warm);
+  border-radius: 5px;
+  font-size: 0.85rem;
+  border-left: 3px solid var(--gold-deep);
+}
+
+/* ============ 表单卡片 ============ */
+.form-card {
+  background: var(--paper);
+  border: 1.5px solid var(--line-strong);
+  border-radius: 8px;
+  padding: 1.8rem 2rem;
+}
+
+.form-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  margin-bottom: 1.3rem;
+}
+
+.field {
+  margin-bottom: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.field label {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.req { color: var(--seal-red); }
+
+.field input,
+.field select,
+.field textarea {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  padding: 0.7rem 0.85rem;
+  border: 1.5px solid var(--line-strong);
+  border-radius: 5px;
+  background: var(--paper);
+  color: var(--ink);
+  transition: border-color 0.2s;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--seal-red);
+}
+
+.field input[readonly] {
+  background: var(--paper-warm);
+  cursor: not-allowed;
+}
+
+.input-invalid {
+  border-color: var(--seal-red) !important;
+  background: rgba(183,55,46,0.04);
+}
+
+.field-error {
+  font-size: 0.78rem;
+  color: var(--seal-red-deep);
+  min-height: 1em;
+}
+
+.submit-btn {
+  width: 100%;
+  justify-content: center;
+  margin-top: 0.5rem;
+  font-size: 1.02rem;
+}
+
+.form-note {
+  margin-top: 0.9rem;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  background: var(--paper-warm);
+  border: 1px dashed var(--line-strong);
+  padding: 0.6rem 0.8rem;
+  border-radius: 5px;
+  line-height: 1.55;
+}
+
+/* ============ 成功状态 ============ */
+.success-state {
+  text-align: center;
+  padding: 1.5rem 0.5rem;
+}
+
+.success-state svg { margin: 0 auto 1rem; }
+
+.success-state h3 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  margin-bottom: 0.6rem;
+}
+
+.success-state p {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+  margin-bottom: 1.3rem;
+}
+
+/* ============ 学员好评迷你卡片 ============ */
+.testimonial-section { background: var(--paper-warm); }
+
+.testimonial-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.4rem;
+}
+
+.testimonial-mini {
+  background: var(--paper);
+  border: 1.5px solid var(--line-strong);
+  border-radius: 6px;
+  padding: 1.4rem;
+}
+
+.testimonial-mini p {
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+  margin-bottom: 0.7rem;
+}
+
+.testimonial-mini cite {
+  font-style: normal;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--seal-red-deep);
+}
+
+@media (max-width: 760px) {
+  .testimonial-row { grid-template-columns: 1fr; }
+}
