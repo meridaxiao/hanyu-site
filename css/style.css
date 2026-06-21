@@ -180,6 +180,39 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   background: var(--ink);
 }
 
+/* ============ 语言切换按钮 ============ */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+}
+
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  border: 1.5px solid var(--ink);
+  border-radius: 20px;
+  overflow: hidden;
+  font-size: 0.8rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.lang-toggle span {
+  padding: 0.35rem 0.85rem;
+  transition: background 0.2s ease, color 0.2s ease;
+  color: var(--ink-soft);
+}
+
+.lang-toggle .lang-active {
+  background: var(--seal-red);
+  color: var(--paper);
+}
+
+@media (max-width: 860px) {
+  .nav-right { gap: 0.8rem; }
+}
+
 @media (max-width: 860px) {
   .nav-links {
     position: fixed;
