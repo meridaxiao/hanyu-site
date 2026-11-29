@@ -1,0 +1,34 @@
+/* 服务与价格页 */
+.svc-hero{background:var(--paper-warm);padding:var(--space-lg) 0 var(--space-md);border-bottom:1px solid var(--line)}
+.svc-title{font-family:var(--font-display);font-weight:900;font-size:clamp(2rem,4vw,2.7rem);margin-bottom:.8rem}
+.svc-lede{max-width:560px;color:var(--ink-soft);font-size:1.02rem}
+
+.trial-card{display:flex;justify-content:space-between;align-items:center;gap:var(--space-md);flex-wrap:wrap;
+  background:var(--ink);color:var(--paper);border-radius:8px;padding:2rem 2.2rem;margin-bottom:var(--space-lg)}
+.trial-card .eyebrow{color:var(--gold)}.trial-card .eyebrow::before{background:var(--gold)}
+.trial-title{font-family:var(--font-display);font-weight:900;font-size:1.6rem;margin-bottom:.5rem}
+.trial-desc{max-width:520px;color:rgba(255,251,240,.75);font-size:.95rem;margin-bottom:.8rem}
+.trial-meta{font-size:.9rem;color:rgba(255,251,240,.85)}
+
+.svc-group-title{font-family:var(--font-display);font-weight:700;font-size:1.35rem;margin:0 0 1.2rem;
+  padding-left:.8rem;border-left:4px solid var(--seal-red)}
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin-bottom:var(--space-lg)}
+.svc-card{background:var(--paper-warm);border:1.5px solid var(--line-strong);border-radius:6px;padding:1.6rem;
+  display:flex;flex-direction:column;gap:1rem}
+.svc-name{font-family:var(--font-display);font-weight:700;font-size:1.15rem}
+.svc-facts{display:flex;flex-direction:column;gap:.5rem}
+.svc-facts div{display:grid;grid-template-columns:5.5rem 1fr;gap:.6rem;font-size:.9rem}
+.svc-facts dt{font-weight:700;color:var(--seal-red-deep)}
+.svc-facts dd{color:var(--ink-soft)}
+.svc-price{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;border-top:1px dashed var(--line-strong);padding-top:1rem}
+.svc-price li{display:flex;flex-direction:column;gap:.2rem;font-size:.9rem;font-weight:700}
+.tier{font-size:.75rem;font-weight:500;color:var(--ink-soft)}
+.tbd{color:var(--seal-red-deep);background:rgba(183,55,46,.08);border:1px dashed var(--seal-red);border-radius:3px;padding:0 .35rem;font-weight:500;font-size:.85em}
+.svc-btn{align-self:flex-start}
+.svc-note{font-size:.85rem;color:var(--seal-red-deep);background:rgba(183,55,46,.07);border:1px dashed var(--seal-red);padding:.7rem .9rem;border-radius:4px}
+@media (max-width:760px){.svc-grid{grid-template-columns:1fr}.svc-facts div{grid-template-columns:4.5rem 1fr}}
+
+/* 价格档位 / 小班价格 */
+.amt{font-family:var(--font-display);font-size:1.45rem;font-weight:900;color:var(--ink);line-height:1.1}
+.svc-price .sub{font-size:.74rem;font-weight:400;color:var(--ink-soft)}
+.svc-groupprice{border-top:1px dashed var(--line-strong);padding-top:1rem;font-size:.9rem;font-weight:700}

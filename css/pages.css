@@ -1,0 +1,13 @@
+/* 教具 / 资源 / 联系方式 */
+.page-hero{background:var(--paper-warm);padding:var(--space-lg) 0 var(--space-xl);min-height:60vh}
+.page-title{font-family:var(--font-display);font-weight:900;font-size:clamp(2rem,4vw,2.7rem);margin-bottom:.8rem}
+.page-lede{max-width:560px;color:var(--ink-soft);font-size:1.02rem;margin-bottom:2rem}
+.soon-box{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;background:var(--paper);border:1.5px dashed var(--line-strong);border-radius:8px;padding:1.6rem 1.8rem;max-width:620px}
+.soon-box p{font-weight:700}
+.contact-list{max-width:520px;display:flex;flex-direction:column;gap:.9rem;margin-bottom:2rem}
+.contact-list li{display:grid;grid-template-columns:6rem 1fr;gap:.8rem;align-items:baseline;background:var(--paper);border:1.5px solid var(--line-strong);border-radius:6px;padding:1rem 1.2rem}
+.contact-list a{color:var(--seal-red-deep);font-weight:700}
+.page-hero .svc-note{max-width:620px}
+.page-hero .tier{font-weight:700;color:var(--seal-red-deep);font-size:.9rem}
+.tbd{color:var(--seal-red-deep);background:rgba(183,55,46,.08);border:1px dashed var(--seal-red);border-radius:3px;padding:0 .35rem;font-weight:500;font-size:.85em}
+.svc-note{font-size:.85rem;color:var(--seal-red-deep);background:rgba(183,55,46,.07);border:1px dashed var(--seal-red);padding:.7rem .9rem;border-radius:4px}
