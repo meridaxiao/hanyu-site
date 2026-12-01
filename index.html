@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="css/home.css">
 <link rel="stylesheet" href="css/home2.css">
 <link rel="stylesheet" href="css/home3.css">
+<link rel="stylesheet" href="css/home4.css">
 </head>
 <body>
 <div class="brushline-top"></div>
@@ -50,20 +51,29 @@
         <a href="services.html" class="btn btn-outline" data-zh="查看课程" data-en="View courses">查看课程</a>
       </div>
       <div class="hero-stats">
-        <div class="stat"><span class="stat-num">5</span><span class="stat-label" data-zh="年教学经验" data-en="Years Teaching">年教学经验</span></div>
+        <div class="stat"><span class="stat-num">5</span><span class="stat-label" data-zh="年教学经验" data-en="Years teaching">年教学经验</span></div>
+        <div class="stat"><span class="stat-num">200+</span><span class="stat-label" data-zh="学生" data-en="Students">学生</span></div>
+        <div class="stat"><span class="stat-num">10+</span><span class="stat-label" data-zh="国家" data-en="Countries">国家</span></div>
+        <div class="stat"><span class="stat-num">1000+</span><span class="stat-label" data-zh="课堂" data-en="Classes">课堂</span></div>
       </div>
     </div>
     <div class="hero-visual reveal">
-      <div class="poster">
-        <div class="poster-top"><span class="poster-brand">nǐ hǎo</span><span class="poster-tag">Your Chinese Pub</span></div>
-        <div class="poster-photo">
-          <svg class="poster-fallback" viewBox="0 0 200 240" aria-hidden="true"><rect width="200" height="240" fill="#f0b429"/><circle cx="100" cy="96" r="36" fill="#1a1a1a"/><path d="M34 240 Q100 140 166 240 Z" fill="#1a1a1a"/></svg>
-          <img src="images/teacher.jpg" alt="" onerror="this.remove()">
-          <span class="poster-seal" aria-hidden="true">教</span>
-        </div>
-        <h2 class="poster-head" data-zh="你好，我是你的中文老师" data-en="Hi, I'm your Chinese teacher">你好，我是你的中文老师</h2>
-        <ul class="poster-chips"><li data-zh="拼音" data-en="Pinyin">拼音</li><li data-zh="新 HSK" data-en="New HSK">新 HSK</li><li data-zh="YCT" data-en="YCT">YCT</li><li data-zh="商务中文" data-en="Business">商务中文</li><li data-zh="口语" data-en="Speaking">口语</li></ul>
-        <a class="poster-cta" href="enroll.html"><span data-zh="免费试听 30 分钟" data-en="Free 30-minute trial">免费试听 30 分钟</span> →</a>
+      <div class="hello-board">
+        <ul class="hello-grid" id="helloGrid">
+          <li class="hello-circle" lang="en" style="--c:#f0b429;--t:#1a1a1a"><span class="hello-word">Hello</span><span class="hello-lang">English</span></li>
+          <li class="hello-circle" lang="zh" style="--c:#b7372e;--t:#fffbf0"><span class="hello-word">你好</span><span class="hello-lang">中文</span></li>
+          <li class="hello-circle" lang="ja" style="--c:#2f5d9e;--t:#fffbf0"><span class="hello-word">こんにちは</span><span class="hello-lang">日本語</span></li>
+          <li class="hello-circle" lang="ko" style="--c:#d86a8a;--t:#1a1a1a"><span class="hello-word">안녕하세요</span><span class="hello-lang">한국어</span></li>
+          <li class="hello-circle" lang="es" style="--c:#e07b39;--t:#1a1a1a"><span class="hello-word">Hola</span><span class="hello-lang">Español</span></li>
+          <li class="hello-circle" lang="fr" style="--c:#7a4a8c;--t:#fffbf0"><span class="hello-word">Bonjour</span><span class="hello-lang">Français</span></li>
+          <li class="hello-circle" lang="ru" style="--c:#1f7a6d;--t:#fffbf0"><span class="hello-word">Привет</span><span class="hello-lang">Русский</span></li>
+          <li class="hello-circle" lang="ar" style="--c:#c8881a;--t:#1a1a1a" dir="rtl"><span class="hello-word">مرحبا</span><span class="hello-lang">العربية</span></li>
+          <li class="hello-circle" lang="th" style="--c:#5b8c3a;--t:#fffbf0"><span class="hello-word">สวัสดี</span><span class="hello-lang">ไทย</span></li>
+          <li class="hello-circle" lang="km" style="--c:#4aa3c7;--t:#1a1a1a"><span class="hello-word">សួស្តី</span><span class="hello-lang">ខ្មែរ</span></li>
+          <li class="hello-circle" lang="id" style="--c:#8b5a2b;--t:#fffbf0"><span class="hello-word">Halo</span><span class="hello-lang">Indonesia</span></li>
+          <li class="hello-circle" lang="hi" style="--c:#1a1a1a;--t:#f0b429"><span class="hello-word">नमस्ते</span><span class="hello-lang">हिन्दी</span></li>
+        </ul>
+        <p class="hello-caption" data-zh="你好，世界；你好，汉字！" data-en="Hello, world; hello, Chinese characters!">你好，世界；你好，汉字！</p>
       </div>
     </div>
   </div>
@@ -107,9 +117,19 @@
   </div>
 </section>
 
-<!-- ============ 自我介绍 / 视频 ============ -->
+<!-- ============ 关于我 ============ -->
 <section class="section about" id="about">
   <div class="container">
+    <div class="about-head reveal">
+      <p class="eyebrow" data-zh="关于我" data-en="About Me">关于我</p>
+      <h2 class="section-title" data-zh="一个把教室搬到全世界的中文老师🌍" data-en="A Chinese teacher who moved the classroom around the world 🌍">一个把教室搬到全世界的中文老师🌍</h2>
+      <ul class="cred-strip">
+        <li class="cred cred-main"><strong data-zh="国际中文教师证书" data-en="International Chinese Teacher Certificate">国际中文教师证书</strong><span>CTCSOL</span></li>
+        <li class="cred cred-main"><strong data-zh="国际注册高级汉语教师" data-en="Internationally Registered Senior Chinese Teacher">国际注册高级汉语教师</strong><span>IPA</span></li>
+        <li class="cred cred-num"><strong>1000+</strong><span data-zh="课堂" data-en="Classes">课堂</span></li>
+        <li class="cred cred-num"><strong>200+</strong><span data-zh="学生" data-en="Students">学生</span></li>
+      </ul>
+    </div>
     <div class="about-grid">
       <div class="about-video reveal">
         <div class="video-frame">
@@ -137,14 +157,15 @@
         <p class="video-caption" data-zh="⚠️ 这是视频占位区域 — 请替换为你的真实自我介绍视频（建议 1–2 分钟）" data-en="⚠️ This is a placeholder video area — replace it with your real self-introduction video (1–2 minutes recommended)">⚠️ 这是视频占位区域 — 请替换为你的真实自我介绍视频（建议 1–2 分钟）</p>
       </div>
       <div class="about-text reveal">
-        <p class="eyebrow" data-zh="关于我" data-en="About Me">关于我</p>
-        <h2 class="section-title" data-zh="专业对外汉语教师 5 年教学经验" data-en="Professional Chinese Teacher 5 Years of Experience">专业对外汉语教师<br>5 年教学经验</h2>
-        <p class="about-body" data-zh="大家好，我是一名专注对外汉语教学的老师。我相信语言学习应该贴近真实生活——不只是背单词、记语法，而是能真正用中文表达自己、理解中国文化。" data-en="Hi, I'm a dedicated teacher of Chinese as a foreign language. I believe language learning should connect to real life — not just memorizing words and grammar, but truly being able to express yourself in Chinese and understand Chinese culture.">大家好，我是一名专注对外汉语教学的老师。我相信语言学习应该贴近真实生活——不只是背单词、记语法，而是能真正用中文表达自己、理解中国文化。</p>
-        <ul class="about-points">
-          <li><span class="point-dot"></span><span data-zh="因材施教，按学习者母语背景调整教学方法" data-en="Personalized teaching adapted to each learner's native language background">因材施教，按学习者母语背景调整教学方法</span></li>
-          <li><span class="point-dot"></span><span data-zh="对外汉语教学资格认证持有者" data-en="Certified Teacher of Chinese as a Foreign Language">对外汉语教学资格认证持有者</span></li>
-          <li><span class="point-dot"></span><span data-zh="课程涵盖应试、口语、商务、文化多个方向" data-en="Courses covering exam prep, conversation, business, and culture">课程涵盖应试、口语、商务、文化多个方向</span></li>
-        </ul>
+        <p class="about-body journey-intro" data-zh="我的“升级打怪”教学路是这样的：" data-en="My “level-up” teaching journey goes like this:">我的“升级打怪”教学路是这样的：</p>
+        <ol class="journey">
+          <li><span class="year">2023</span><span data-zh="背起行囊去柬埔寨支教，做了一年的国际中文志愿者，在热带的阳光里播下汉字的种子；" data-en="Backpacked to Cambodia as an international Chinese volunteer teacher for a year, planting seeds of Chinese characters under the tropical sun;">背起行囊去柬埔寨支教，做了一年的国际中文志愿者，在热带的阳光里播下汉字的种子；</span></li>
+          <li><span class="year">2024</span><span data-zh="转战线上教育，和多家机构合作，隔着屏幕把中文课玩出了新花样；" data-en="Moved into online education, working with several institutions and finding new ways to make Chinese lessons fun through the screen;">转战线上教育，和多家机构合作，隔着屏幕把中文课玩出了新花样；</span></li>
+          <li><span class="year">2025</span><span data-zh="正式解锁“数字游民+中文老师”新身份！一边环球旅行，一边教大家说中文。" data-en="Unlocked a new identity: “digital nomad + Chinese teacher”! Travelling the world while teaching everyone Chinese.">正式解锁“数字游民+中文老师”新身份！一边环球旅行，一边教大家说中文。</span></li>
+        </ol>
+        <p class="about-body" data-zh="在旅途中，我顺便点亮了不少奇怪的技能树：在泰国普吉岛学调酒🍹、去巴厘岛学冲浪🏄‍♀️、到澳大利亚墨尔本的雪山学滑雪⛷️，还潜入大堡礁的海底和鱼群打招呼🤿！" data-en="Along the way I've unlocked quite a few quirky skill trees: learning to mix cocktails in Phuket, Thailand 🍹, learning to surf in Bali 🏄‍♀️, skiing in the snowy mountains near Melbourne, Australia ⛷️, and diving into the Great Barrier Reef to say hello to the fish 🤿!">在旅途中，我顺便点亮了不少奇怪的技能树：在泰国普吉岛学调酒🍹、去巴厘岛学冲浪🏄‍♀️、到澳大利亚墨尔本的雪山学滑雪⛷️，还潜入大堡礁的海底和鱼群打招呼🤿！</p>
+        <p class="about-body" data-zh="在我的课堂上，没有枯燥的死记硬背。跟着我，你不仅可以轻松学好地道的中文，还能跟着我的镜头和故事，一起看遍这个超好玩的世界！准备好和我一起出发了吗？" data-en="In my classes there's no boring rote memorization. With me, you can learn authentic Chinese with ease, and follow my camera and stories to see this wonderfully fun world together! Ready to set off with me?">在我的课堂上，没有枯燥的死记硬背。跟着我，你不仅可以轻松学好地道的中文，还能跟着我的镜头和故事，一起看遍这个超好玩的世界！准备好和我一起出发了吗？</p>
+        <a class="btn btn-primary" href="enroll.html" data-zh="预约免费试听" data-en="Book a free trial">预约免费试听</a>
       </div>
     </div>
   </div>
@@ -240,5 +261,6 @@
 
 <script src="js/main.js"></script>
 <script src="js/lang.js"></script>
+<script src="js/hello.js"></script>
 </body>
 </html>

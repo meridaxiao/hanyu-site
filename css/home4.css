@@ -1,0 +1,37 @@
+/* 首页：数字、各国“你好”圆圈、关于我 */
+.hero-stats{flex-wrap:wrap;gap:1.2rem 2.2rem}
+
+/* 各国“你好” */
+.hello-board{max-width:440px;margin:0 auto;background:var(--paper-warm);border:2px solid var(--ink);border-radius:10px;
+  padding:1.4rem 1.2rem 1.2rem;box-shadow:8px 10px 0 var(--gold)}
+.hello-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem;margin-bottom:1.1rem}
+.hello-circle{aspect-ratio:1;border-radius:50%;background:var(--c);color:var(--t);display:flex;flex-direction:column;
+  align-items:center;justify-content:center;text-align:center;line-height:1.15;position:relative;
+  font-family:'Noto Sans','Noto Sans SC',system-ui,sans-serif;
+  transition:transform .5s cubic-bezier(.34,1.56,.64,1),box-shadow .4s ease}
+.hello-word{font-weight:700;font-size:clamp(.78rem,2.2vw,1.02rem);padding:0 .15rem}
+.hello-lang{font-size:.58rem;opacity:.8;margin-top:.2rem;letter-spacing:.04em}
+.hello-circle.pop{transform:scale(1.5);z-index:3;box-shadow:0 8px 18px rgba(26,26,26,.28)}
+.hello-caption{text-align:center;font-family:var(--font-display);font-weight:900;font-size:1.2rem;padding-top:.9rem;border-top:1.5px solid var(--line-strong)}
+@media (prefers-reduced-motion:reduce){.hello-circle{transition:none}}
+
+/* 关于我 */
+.about-head{text-align:center;max-width:900px;margin:0 auto var(--space-lg)}
+.about-head .eyebrow{justify-content:center}
+.about-head .section-title{margin-bottom:1.6rem}
+.cred-strip{display:grid;grid-template-columns:1.4fr 1.4fr 1fr 1fr;gap:.9rem;text-align:left}
+.cred{display:flex;flex-direction:column;justify-content:center;gap:.25rem;padding:1rem 1.1rem;border:2px solid var(--ink);border-radius:8px}
+.cred strong{font-family:var(--font-display);font-weight:900;line-height:1.25}
+.cred span{font-size:.8rem;font-weight:700;letter-spacing:.06em}
+.cred-main{background:var(--seal-red);color:var(--paper);box-shadow:4px 4px 0 var(--ink)}
+.cred-main strong{font-size:1rem}
+.cred-num{background:var(--gold);color:var(--ink);box-shadow:4px 4px 0 var(--ink);text-align:center;align-items:center}
+.cred-num strong{font-size:1.7rem}
+@media (max-width:860px){.cred-strip{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.cred-strip{grid-template-columns:1fr}}
+
+.journey-intro{font-weight:700;color:var(--ink)}
+.journey{display:flex;flex-direction:column;gap:.8rem;margin:0 0 1.2rem}
+.journey li{display:grid;grid-template-columns:3.6rem 1fr;gap:.9rem;align-items:baseline;font-size:.96rem;color:var(--ink-soft)}
+.year{font-family:var(--font-display);font-weight:900;font-size:.95rem;text-align:center;background:var(--ink);color:var(--gold);border-radius:3px;padding:.15rem 0}
+.about-text .btn{margin-top:.4rem}
