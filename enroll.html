@@ -3,15 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>报名预约 — nǐ hǎo · Your Chinese Pub</title>
-<meta name="description" content="在线预约试听课程，填写报名表单，选择你方便的上课日期。">
+<title>预约免费试听 — nǐ hǎo · Your Chinese Pub</title>
+<meta name="description" content="预约一节免费的 30 分钟试听课，留言给我即可。">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/enroll.css">
+<link rel="stylesheet" href="css/booking.css">
 </head>
 <body>
-
 <div class="brushline-top"></div>
-
 <header class="site-header">
   <nav class="nav">
     <a href="index.html" class="brand">
@@ -24,120 +23,98 @@
     </a>
     <div class="nav-right">
       <ul class="nav-links">
+        <li><a href="china.html" data-zh="走近中国" data-en="Explore China">走近中国</a></li>
         <li><a href="services.html" data-zh="课程" data-en="Courses">课程</a></li>
-        <li><a href="tools.html" data-zh="教具" data-en="Teaching Tools">教具</a></li>
         <li><a href="resources.html" data-zh="资源" data-en="Resources">资源</a></li>
+        <li><a href="tools.html" data-zh="教具" data-en="Teaching Tools">教具</a></li>
         <li><a href="enroll.html" class="active" data-zh="预约" data-en="Book">预约</a></li>
-        <li><a href="contact.html" data-zh="联系方式" data-en="Contact">联系方式</a></li>
       </ul>
       <button class="lang-toggle" type="button" aria-label="切换语言 / Switch language" aria-pressed="false">
         <span class="lang-zh lang-active">中</span><span class="lang-en">EN</span>
       </button>
-      <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+      <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </nav>
 </header>
 
-<section class="enroll-hero">
-  <div class="container reveal">
-    <p class="eyebrow" data-zh="预约试听" data-en="Book a Trial">预约试听</p>
-    <h1 class="enroll-hero-title" data-zh="报名预约" data-en="Enrollment">报名预约</h1>
-    <p class="enroll-hero-desc" data-zh="选择一个你方便的日期，填写下方表单，我会在 24 小时内通过邮箱与你确认具体上课时间。" data-en="Choose a convenient date and fill out the form below — I'll confirm your class time by email within 24 hours.">选择一个你方便的日期，填写下方表单，我会在 24 小时内通过邮箱与你确认具体上课时间。</p>
+<!-- ============ 开场：预约试听 + 老师卡片 ============ -->
+<section class="book-hero">
+  <div class="container book-hero-grid">
+    <div class="reveal">
+      <p class="eyebrow" data-zh="预约免费试听" data-en="Book a free trial">预约免费试听</p>
+      <h1 class="book-title" data-zh="先见一面，聊 30 分钟。" data-en="Let's meet first — 30 minutes.">先见一面，聊 30 分钟。</h1>
+      <p class="book-lede" data-zh="简单介绍一下你自己，我会用邮件回复你。关于课程的问题也可以写在这里。" data-en="Tell me a little about yourself and I'll reply by email. Questions about the lessons are welcome here too.">简单介绍一下你自己，我会用邮件回复你。关于课程的问题也可以写在这里。</p>
+      <ul class="book-points">
+        <li><span class="point-dot"></span><span data-zh="30 分钟，免费" data-en="30 minutes, free">30 分钟，免费</span></li>
+        <li><span class="point-dot"></span><span data-zh="一对一在线" data-en="1-on-1, online">一对一在线</span></li>
+        <li><span class="point-dot"></span><span data-zh="了解你的水平和目标，体验教学风格" data-en="We look at your level and goals, and try my teaching style">了解你的水平和目标，体验教学风格</span></li>
+        <li><span class="point-dot"></span><span data-zh="试完再决定，不用承诺" data-en="Decide after the trial — no commitment">试完再决定，不用承诺</span></li>
+      </ul>
+    </div>
+    <aside class="teacher-card reveal">
+      <div class="teacher-photo">
+        <svg class="teacher-fallback" viewBox="0 0 200 240" aria-hidden="true"><rect width="200" height="240" fill="#f0b429"/><circle cx="100" cy="96" r="36" fill="#1a1a1a"/><path d="M34 240 Q100 140 166 240 Z" fill="#1a1a1a"/></svg>
+        <img src="images/teacher.jpg" alt="" onerror="this.remove()">
+      </div>
+      <p class="teacher-line" data-zh="专业对外汉语教师" data-en="Professional Chinese teacher">专业对外汉语教师</p>
+      <p class="teacher-sub" data-zh="5 年教学经验" data-en="5 years of teaching experience">5 年教学经验</p>
+    </aside>
   </div>
 </section>
 
+<!-- ============ 留言表单 + 三步 ============ -->
 <section class="section section-tight">
-  <div class="container enroll-grid">
+  <div class="container book-grid">
 
-    <!-- ============ 日历 ============ -->
-    <div class="calendar-card reveal">
-      <div class="calendar-header">
-        <h2 class="calendar-title" data-zh="选择意向日期" data-en="Select a Preferred Date">选择意向日期</h2>
-        <div class="calendar-nav">
-          <button type="button" class="cal-btn" id="prevMonth" aria-label="上一月">‹</button>
-          <span id="monthLabel" class="month-label">2026年6月</span>
-          <button type="button" class="cal-btn" id="nextMonth" aria-label="下一月">›</button>
-        </div>
-      </div>
-      <div class="calendar-weekdays">
-        <span class="wd" data-zh="日" data-en="Sun">日</span><span class="wd" data-zh="一" data-en="Mon">一</span><span class="wd" data-zh="二" data-en="Tue">二</span><span class="wd" data-zh="三" data-en="Wed">三</span><span class="wd" data-zh="四" data-en="Thu">四</span><span class="wd" data-zh="五" data-en="Fri">五</span><span class="wd" data-zh="六" data-en="Sat">六</span>
-      </div>
-      <div class="calendar-grid" id="calendarGrid" role="grid" aria-label="日期选择"></div>
-      <p class="calendar-hint">
-        <span class="legend-dot legend-available"></span><span data-zh="可预约" data-en="Available">可预约</span>
-        <span class="legend-dot legend-selected"></span><span data-zh="已选择" data-en="Selected">已选择</span>
-        <span class="legend-dot legend-past"></span><span data-zh="不可选" data-en="Unavailable">不可选</span>
-      </p>
-      <p class="selected-readout" id="selectedReadout" data-zh="尚未选择日期 — 请在日历中点击一个日期" data-en="No date selected yet — please click a date in the calendar">尚未选择日期 — 请在日历中点击一个日期</p>
-    </div>
-
-    <!-- ============ 表单 ============ -->
     <div class="form-card reveal">
-      <h2 class="form-title" data-zh="在线报名表单" data-en="Online Enrollment Form">在线报名表单</h2>
+      <h2 class="form-title" data-zh="给我留言" data-en="Leave me a message">给我留言</h2>
       <form id="enrollForm" novalidate>
-
         <div class="field">
-          <label for="fullName" data-zh="姓名" data-en="Full Name">姓名 <span class="req">*</span></label>
-          <input type="text" id="fullName" name="fullName" placeholder="请输入你的姓名" data-zh-placeholder="请输入你的姓名" data-en-placeholder="Enter your full name" required>
+          <label for="fullName"><span data-zh="姓名" data-en="Name">姓名</span> <span class="req">*</span></label>
+          <input type="text" id="fullName" name="fullName" data-zh-placeholder="你的名字" data-en-placeholder="Your name" placeholder="你的名字" required>
           <span class="field-error" data-error-for="fullName"></span>
         </div>
-
         <div class="field">
-          <label for="email" data-zh="邮箱" data-en="Email">邮箱 <span class="req">*</span></label>
+          <label for="email"><span data-zh="邮箱" data-en="Email">邮箱</span> <span class="req">*</span></label>
           <input type="email" id="email" name="email" placeholder="you@example.com" required>
           <span class="field-error" data-error-for="email"></span>
         </div>
-
         <div class="field">
-          <label for="phone" data-zh="电话 / 微信" data-en="Phone / WeChat">电话 / 微信</label>
-          <input type="tel" id="phone" name="phone" placeholder="方便联系的电话或微信号" data-zh-placeholder="方便联系的电话或微信号" data-en-placeholder="Best phone number or WeChat ID to reach you">
-        </div>
-
-        <div class="field">
-          <label for="level" data-zh="中文水平" data-en="Chinese Level">中文水平</label>
+          <label for="level" data-zh="中文水平" data-en="Chinese level">中文水平</label>
           <select id="level" name="level">
-            <option value="" data-zh="请选择 — 零基础 / HSK 等级" data-en="Select — Beginner / HSK Level">请选择 — 零基础 / HSK 等级</option>
+            <option value="" data-zh="请选择" data-en="Select">请选择</option>
             <option value="零基础" data-zh="零基础" data-en="Complete beginner">零基础</option>
-            <option value="HSK1-2" data-zh="HSK 1–2 级" data-en="HSK Level 1–2">HSK 1–2 级</option>
-            <option value="HSK3-4" data-zh="HSK 3–4 级" data-en="HSK Level 3–4">HSK 3–4 级</option>
-            <option value="HSK5-6" data-zh="HSK 5–6 级" data-en="HSK Level 5–6">HSK 5–6 级</option>
-            <option value="母语者水平" data-zh="接近母语者水平" data-en="Near-native level">接近母语者水平</option>
+            <option value="HSK 1–2 级" data-zh="HSK 1–2 级" data-en="HSK Level 1–2">HSK 1–2 级</option>
+            <option value="HSK 3–4 级" data-zh="HSK 3–4 级" data-en="HSK Level 3–4">HSK 3–4 级</option>
+            <option value="HSK 5–6 级" data-zh="HSK 5–6 级" data-en="HSK Level 5–6">HSK 5–6 级</option>
+            <option value="不确定" data-zh="不确定" data-en="Not sure">不确定</option>
           </select>
         </div>
-
         <div class="field">
-          <label for="course" data-zh="目标课程" data-en="Target Course">目标课程 <span class="req">*</span></label>
+          <label for="timezone" data-zh="所在时区或城市" data-en="Your time zone or city">所在时区或城市</label>
+          <input type="text" id="timezone" name="timezone" data-zh-placeholder="例如：悉尼、伦敦、UTC+8" data-en-placeholder="e.g. Sydney, London, UTC+8" placeholder="例如：悉尼、伦敦、UTC+8">
+        </div>
+        <div class="field">
+          <label for="course"><span data-zh="想试听的课程" data-en="Course you'd like to try">想试听的课程</span> <span class="req">*</span></label>
           <select id="course" name="course" required>
-            <option value="" data-zh="请选择感兴趣的课程" data-en="Select a course you're interested in">请选择感兴趣的课程</option>
-            <option value="拼音" data-zh="拼音" data-en="Pinyin">拼音</option>
-            <option value="新HSK教程" data-zh="新 HSK 教程" data-en="New HSK Course">新 HSK 教程</option>
+            <option value="" data-zh="请选择" data-en="Select">请选择</option>
+            <option value="拼音入门" data-zh="拼音入门" data-en="Pinyin Starter">拼音入门</option>
+            <option value="新 HSK 备考" data-zh="新 HSK 备考" data-en="New HSK Prep">新 HSK 备考</option>
             <option value="YCT" data-zh="YCT" data-en="YCT">YCT</option>
-            <option value="新时代经贸汉语口语" data-zh="新时代经贸汉语口语" data-en="Modern Business Chinese Conversation">新时代经贸汉语口语</option>
-            <option value="中文900句" data-zh="中文 900 句" data-en="900 Spoken Chinese Sentences">中文 900 句</option>
-            <option value="一起说中文" data-zh="一起说中文" data-en="Let's Speak Chinese Together">一起说中文</option>
-            <option value="中国文化小课堂" data-zh="中国文化小课堂" data-en="Chinese Culture Mini-Class">中国文化小课堂</option>
-            <option value="中国歌曲" data-zh="中国歌曲" data-en="Chinese Songs">中国歌曲</option>
-            <option value="还不确定" data-zh="还不确定，希望先咨询" data-en="Not sure yet — would like to consult first">还不确定，希望先咨询</option>
+            <option value="商务中文" data-zh="商务中文" data-en="Business Chinese">商务中文</option>
+            <option value="口语闲聊" data-zh="口语闲聊" data-en="Conversation Practice">口语闲聊</option>
+            <option value="中文定制课" data-zh="中文定制课" data-en="Custom Chinese Course">中文定制课</option>
+            <option value="小班课" data-zh="小班课" data-en="Small group class">小班课</option>
+            <option value="还不确定，想先聊聊" data-zh="还不确定，想先聊聊" data-en="Not sure yet — let's talk">还不确定，想先聊聊</option>
           </select>
           <span class="field-error" data-error-for="course"></span>
         </div>
-
         <div class="field">
-          <label for="dateDisplay" data-zh="意向日期" data-en="Preferred Date">意向日期</label>
-          <input type="text" id="dateDisplay" name="dateDisplay" placeholder="请在左侧日历中选择" data-zh-placeholder="请在左侧日历中选择" data-en-placeholder="Please select from the calendar on the left" readonly>
+          <label for="message" data-zh="你的目标或问题（选填）" data-en="Your goal or question (optional)">你的目标或问题（选填）</label>
+          <textarea id="message" name="message" rows="4" data-zh-placeholder="例如：想考 HSK 4、下个月要去中国工作……" data-en-placeholder="e.g. I want to pass HSK 4, or I'm moving to China next month…" placeholder="例如：想考 HSK 4、下个月要去中国工作……"></textarea>
         </div>
-
-        <div class="field">
-          <label for="message" data-zh="补充说明" data-en="Additional Notes">补充说明</label>
-          <textarea id="message" name="message" rows="3" placeholder="例如：方便的时间段、学习目标等（选填）" data-zh-placeholder="例如：方便的时间段、学习目标等（选填）" data-en-placeholder="e.g. preferred time slots, learning goals (optional)"></textarea>
-        </div>
-
-        <button type="submit" class="btn btn-primary submit-btn" data-zh="提交报名" data-en="Submit">提交报名</button>
-        <p class="form-note" id="formNote" data-zh="⚠️ 当前表单尚未连接邮箱服务，提交后会打开你的邮件客户端发送信息。后续接入 Formspree 等服务后将改为自动发送。" data-en="⚠️ This form is not yet connected to an email service — submitting will open your email client to send the message. Once a service like Formspree is connected, this will switch to automatic sending.">
-          ⚠️ 当前表单尚未连接邮箱服务，提交后会打开你的邮件客户端发送信息。后续接入 Formspree 等服务后将改为自动发送。
-        </p>
+        <button type="submit" class="btn btn-primary submit-btn" data-zh="发送预约" data-en="Send">发送预约</button>
+        <p class="form-note" data-zh="点击后会打开你的邮件软件，内容已经写好，你确认发送即可。" data-en="This opens your email app with the message already written — just confirm and send.">点击后会打开你的邮件软件，内容已经写好，你确认发送即可。</p>
       </form>
 
       <div class="success-state" id="successState" hidden>
@@ -145,72 +122,73 @@
           <circle cx="30" cy="30" r="28" fill="#b7372e"/>
           <path d="M18 31 L26 39 L42 21" stroke="#fffbf0" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
-        <h3 data-zh="报名信息已准备好！" data-en="Your enrollment info is ready!">报名信息已准备好！</h3>
-        <p data-zh="你的邮件客户端应已打开待发送的报名邮件。如果没有自动打开，请直接发送邮件至 teacher@example.com。" data-en="Your email client should have opened with the enrollment message ready to send. If it didn't open automatically, please email teacher@example.com directly.">你的邮件客户端应已打开待发送的报名邮件。如果没有自动打开，请直接发送邮件至 <strong>teacher@example.com</strong>。</p>
-        <button type="button" class="btn btn-outline" id="resetForm" data-zh="填写新的报名" data-en="Submit Another Enrollment">填写新的报名</button>
+        <h3 data-zh="邮件已准备好" data-en="Your email is ready">邮件已准备好</h3>
+        <p data-zh="你的邮件软件应该已经打开。如果没有，请复制下面的内容，发到 meridaxiao2@gmail.com。" data-en="Your email app should have opened. If it didn't, copy the text below and send it to meridaxiao2@gmail.com.">你的邮件软件应该已经打开。如果没有，请复制下面的内容，发到 meridaxiao2@gmail.com。</p>
+        <textarea id="mailText" class="mail-text" rows="7" readonly></textarea>
+        <div class="success-actions">
+          <button type="button" class="btn btn-primary" id="copyMail" data-zh="复制内容" data-en="Copy text">复制内容</button>
+          <button type="button" class="btn btn-outline" id="resetForm" data-zh="重新填写" data-en="Start over">重新填写</button>
+        </div>
       </div>
+    </div>
+
+    <div class="steps-col">
+      <h2 class="steps-title reveal" data-zh="三步，第一步只要一分钟" data-en="Three steps — the first takes a minute">三步，第一步只要一分钟</h2>
+      <ol class="steps-list">
+        <li class="step reveal"><span class="seal">1</span><div>
+          <h3 data-zh="给我留言" data-en="Leave me a message">给我留言</h3>
+          <p data-zh="名字、邮箱、水平和时区。写一句你的目标更好，不写也可以。" data-en="Your name, email, level and time zone. A line about your goal helps, but it's optional.">名字、邮箱、水平和时区。写一句你的目标更好，不写也可以。</p></div></li>
+        <li class="step reveal"><span class="seal">2</span><div>
+          <h3 data-zh="我邮件回复你" data-en="I reply by email">我邮件回复你</h3>
+          <p data-zh="按你所在的时区，给你几个可以选的时间。" data-en="I'll send a few time options in your time zone.">按你所在的时区，给你几个可以选的时间。</p></div></li>
+        <li class="step reveal"><span class="seal">3</span><div>
+          <h3 data-zh="我们线上见面" data-en="We meet online">我们线上见面</h3>
+          <p data-zh="30 分钟：聊一聊你的目标，看看适合你的学习路径。" data-en="30 minutes: we talk about your goals and find the path that suits you.">30 分钟：聊一聊你的目标，看看适合你的学习路径。</p></div></li>
+      </ol>
     </div>
 
   </div>
 </section>
 
-<!-- ============ 学员好评 ============ -->
-<section class="section testimonial-section">
+<!-- ============ 常见问题 ============ -->
+<section class="section faq-section">
   <div class="container">
     <div class="section-head reveal">
-      <p class="eyebrow" data-zh="学员好评" data-en="Student Reviews">学员好评</p>
-      <h2 class="section-title" data-zh="来自学员的真实反馈" data-en="Real Feedback from Students">来自学员的真实反馈</h2>
+      <p class="eyebrow" data-zh="预约之前" data-en="Before you book">预约之前</p>
+      <h2 class="section-title" data-zh="大家最先问的几个问题" data-en="Questions people ask first">大家最先问的几个问题</h2>
     </div>
-    <div class="testimonial-row">
-      <blockquote class="testimonial-mini reveal">
-        <p data-zh="“报名流程很简单，老师回复也很快。”" data-en="“The enrollment process was simple, and the teacher replied quickly.”">"报名流程很简单，老师回复也很快。"</p>
-        <cite>— Maria S.</cite>
-      </blockquote>
-      <blockquote class="testimonial-mini reveal">
-        <p data-zh="“试听课让我对课程安排有了清楚的认识。”" data-en="“The trial class gave me a clear sense of how the course is structured.”">"试听课让我对课程安排有了清楚的认识。"</p>
-        <cite>— James L.</cite>
-      </blockquote>
-      <blockquote class="testimonial-mini reveal">
-        <p data-zh="“老师会根据我的水平调整教学节奏，很贴心。”" data-en="“The teacher adjusts the pace to my level — really thoughtful.”">"老师会根据我的水平调整教学节奏，很贴心。"</p>
-        <cite>— Yuki T.</cite>
-      </blockquote>
+    <div class="faq-list">
+      <details class="faq reveal"><summary data-zh="我完全零基础，可以学吗？" data-en="I'm a complete beginner — can I learn?">我完全零基础，可以学吗？</summary>
+        <p data-zh="可以。零基础的同学可以从「拼音入门」开始，先把发音和声调打好基础。" data-en="Yes. Complete beginners can start with the Pinyin Starter course to build a solid base in pronunciation and tones.">可以。零基础的同学可以从「拼音入门」开始，先把发音和声调打好基础。</p></details>
+      <details class="faq reveal"><summary data-zh="课是怎么上的？" data-en="How do the lessons work?">课是怎么上的？</summary>
+        <p data-zh="在线上课，有一对一，也有 2–4 人的小班。每节 60 分钟。" data-en="Lessons are online, either 1-on-1 or in small groups of 2–4. Each lesson is 60 minutes.">在线上课，有一对一，也有 2–4 人的小班。每节 60 分钟。</p></details>
+      <details class="faq reveal"><summary data-zh="价格是多少？" data-en="How much does it cost?">价格是多少？</summary>
+        <p data-zh="试听课免费。一对一每节 $20–$30，小班每人每节 $10–$15，均为美元。详细价格请看「课程」页。" data-en="The trial is free. 1-on-1 lessons are $20–$30 each and small groups are $10–$15 per person, all in USD. See the Courses page for details.">试听课免费。一对一每节 $20–$30，小班每人每节 $10–$15，均为美元。详细价格请看「课程」页。</p></details>
+      <details class="faq reveal"><summary data-zh="我在不同的时区，怎么约时间？" data-en="I'm in a different time zone — how do we find a time?">我在不同的时区，怎么约时间？</summary>
+        <p data-zh="留言时写上你所在的城市或时区，我会按你的时区给你几个时间选择。" data-en="Write your city or time zone in the form and I'll offer times in your time zone.">留言时写上你所在的城市或时区，我会按你的时区给你几个时间选择。</p></details>
     </div>
+  </div>
+</section>
+
+<!-- ============ 邮箱 ============ -->
+<section class="section section-tight email-section">
+  <div class="container email-box reveal">
+    <div>
+      <h2 class="email-title" data-zh="更想直接写信？" data-en="Prefer to write directly?">更想直接写信？</h2>
+      <p data-zh="直接发邮件给我，回复你的就是我本人。" data-en="Email me directly — you'll hear back from me personally.">直接发邮件给我，回复你的就是我本人。</p>
+    </div>
+    <a class="email-link" href="mailto:meridaxiao2@gmail.com">meridaxiao2@gmail.com</a>
   </div>
 </section>
 
 <footer class="site-footer">
   <div class="container">
-    <div class="footer-grid">
-      <div>
-        <p class="footer-brand">nǐ hǎo · Your Chinese Pub</p>
-        <p class="footer-desc" data-zh="专业对外汉语教学，一对一在线课堂。从拼音到流利表达，陪你走完每一步。" data-en="Professional Chinese language teaching, 1-on-1 online classes. From Pinyin to fluent expression, every step of the way.">专业对外汉语教学，一对一在线课堂。从拼音到流利表达，陪你走完每一步。</p>
-      </div>
-      <div class="footer-col">
-        <h4 data-zh="导航" data-en="Navigation">导航</h4>
-        <ul>
-          <li><a href="services.html" data-zh="课程" data-en="Courses">课程</a></li>
-          <li><a href="tools.html" data-zh="教具" data-en="Teaching Tools">教具</a></li>
-          <li><a href="resources.html" data-zh="资源" data-en="Resources">资源</a></li>
-          <li><a href="enroll.html" data-zh="预约" data-en="Book">预约</a></li>
-          <li><a href="contact.html" data-zh="联系方式" data-en="Contact">联系方式</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4 data-zh="联系方式" data-en="Contact">联系方式</h4>
-        <ul>
-          <li><span data-zh="邮箱：teacher@example.com" data-en="Email: teacher@example.com">邮箱：teacher@example.com</span></li>
-          <li><span data-zh="微信：your-wechat-id" data-en="WeChat: your-wechat-id">微信：your-wechat-id</span></li>
-          <li><span data-zh="工作时间：周一至周五 9:00–18:00" data-en="Hours: Mon–Fri 9:00 AM–6:00 PM">工作时间：周一至周五 9:00–18:00</span></li>
-        </ul>
-      </div>
-    </div>
     <div class="footer-bottom">
       <span data-zh="© 2026 nǐ hǎo · Your Chinese Pub. 个人教学网站。" data-en="© 2026 nǐ hǎo · Your Chinese Pub. A personal teaching website.">© 2026 nǐ hǎo · Your Chinese Pub. 个人教学网站。</span>
-      <span data-zh="设计示例内容，请替换为真实信息" data-en="Sample content — please replace with real information">设计示例内容，请替换为真实信息</span>
+      <span><a href="mailto:meridaxiao2@gmail.com">meridaxiao2@gmail.com</a></span>
     </div>
   </div>
 </footer>
-
 <script src="js/main.js"></script>
 <script src="js/lang.js"></script>
 <script src="js/enroll.js"></script>

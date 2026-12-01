@@ -1,0 +1,12 @@
+/* 首页：课程概览 */
+.teaser-section{background:var(--paper-warm)}
+.teaser-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.teaser-card{display:block;background:var(--paper);border:1.5px solid var(--line-strong);border-radius:6px;padding:1.4rem 1.5rem;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.teaser-card:hover{transform:translateY(-4px);box-shadow:5px 8px 0 rgba(26,26,26,.08);border-color:var(--seal-red)}
+.teaser-card h3{font-family:var(--font-display);font-weight:700;font-size:1.1rem;margin-bottom:.4rem}
+.teaser-card p{font-size:.88rem;color:var(--ink-soft)}
+.teaser-more{margin-top:1.6rem;font-weight:700}
+.teaser-more a{color:var(--seal-red-deep);border-bottom:2px solid var(--seal-red-deep)}
+@media (max-width:900px){.teaser-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.teaser-grid{grid-template-columns:1fr}}

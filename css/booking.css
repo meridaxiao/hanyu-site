@@ -1,0 +1,33 @@
+/* 预约页（参照 eachtone 联系页的结构：开场 → 留言 → 三步 → 常见问题 → 邮箱） */
+.book-hero{background:var(--paper-warm);padding:var(--space-lg) 0 var(--space-lg);border-bottom:1px solid var(--line)}
+.book-hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:var(--space-lg);align-items:center}
+.book-title{font-family:var(--font-display);font-weight:900;font-size:clamp(2rem,4.2vw,3rem);line-height:1.2;margin-bottom:1rem}
+.book-lede{max-width:540px;color:var(--ink-soft);font-size:1.02rem;margin-bottom:1.4rem}
+.book-points{display:flex;flex-direction:column;gap:.6rem}
+.book-points li{display:flex;align-items:baseline;gap:.7rem;font-size:.96rem}
+.teacher-card{background:var(--paper);border:2px solid var(--ink);border-radius:8px;padding:1.1rem;box-shadow:6px 6px 0 var(--gold);max-width:300px;justify-self:center;width:100%}
+.teacher-photo{position:relative;aspect-ratio:4/4.6;border-radius:6px;overflow:hidden;border:1.5px solid var(--ink);margin-bottom:.9rem;background:var(--gold)}
+.teacher-photo img,.teacher-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
+.teacher-line{font-family:var(--font-display);font-weight:700;font-size:1.05rem}
+.teacher-sub{font-size:.85rem;color:var(--ink-soft)}
+.book-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:var(--space-md);align-items:start}
+.steps-title{font-family:var(--font-display);font-weight:700;font-size:1.2rem;margin-bottom:1.4rem}
+.steps-list{display:flex;flex-direction:column;gap:1.4rem}
+.step{display:grid;grid-template-columns:2.4rem 1fr;gap:1rem}
+.step h3{font-family:var(--font-display);font-weight:700;font-size:1.05rem;margin-bottom:.25rem}
+.step p{font-size:.9rem;color:var(--ink-soft)}
+.faq-section{background:var(--paper-warm)}
+.faq-list{max-width:760px;display:flex;flex-direction:column;gap:.8rem}
+.faq{background:var(--paper);border:1.5px solid var(--line-strong);border-radius:6px;padding:1rem 1.2rem}
+.faq summary{cursor:pointer;font-weight:700;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--seal-red-deep);font-weight:900}
+.faq[open] summary::after{content:"–"}
+.faq p{margin-top:.7rem;font-size:.92rem;color:var(--ink-soft)}
+.email-box{display:flex;justify-content:space-between;align-items:center;gap:var(--space-md);flex-wrap:wrap;background:var(--ink);color:var(--paper);border-radius:8px;padding:1.8rem 2.2rem}
+.email-title{font-family:var(--font-display);font-weight:700;font-size:1.3rem;margin-bottom:.3rem}
+.email-box p{color:rgba(255,251,240,.75);font-size:.92rem}
+.email-link{font-weight:700;color:var(--gold);border-bottom:2px solid var(--gold);word-break:break-all}
+.mail-text{width:100%;font-family:var(--font-body);font-size:.85rem;padding:.7rem;border:1.5px solid var(--line-strong);border-radius:5px;background:var(--paper-warm);margin-bottom:1rem;resize:vertical}
+.success-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+@media (max-width:900px){.book-hero-grid,.book-grid{grid-template-columns:1fr}}
