@@ -31,3 +31,8 @@
 .mail-text{width:100%;font-family:var(--font-body);font-size:.85rem;padding:.7rem;border:1.5px solid var(--line-strong);border-radius:5px;background:var(--paper-warm);margin-bottom:1rem;resize:vertical}
 .success-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
 @media (max-width:900px){.book-hero-grid,.book-grid{grid-template-columns:1fr}}
+
+/* 老师卡片：姓名在上，认证在下 */
+.teacher-name{font-family:var(--font-display);font-weight:900;font-size:1.3rem;text-align:center;margin-bottom:.7rem}
+.teacher-certs{display:flex;flex-direction:column;gap:.5rem}
+.teacher-certs li{font-size:.8rem;font-weight:700;line-height:1.35;text-align:center;padding:.5rem .6rem;background:var(--seal-red);color:var(--paper);border-radius:4px}
